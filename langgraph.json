@@ -1,0 +1,9 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": {
+      "path": "./src/chat/chatbot.py:graph"
+    }
+  },
+  "env": ".env"
+}
